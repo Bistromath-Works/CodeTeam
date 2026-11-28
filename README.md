@@ -1,6 +1,6 @@
 # The Code Team
 
-> Eleven engineers, four of whom build the thing you are talking to, seven of whom have strong and well-documented opinions about how you should be building yours. They do not all agree. That is the feature.
+> Thirteen engineers, four of whom shaped the thing you are talking to, nine of whom have strong and well-documented opinions about how you should be building yours. They do not all agree. That is the feature.
 
 > **Not affiliated.** The people portrayed here have not endorsed, sponsored or reviewed this project. They are reconstructions from public material; see *A Note On The People In Here*.
 
@@ -12,7 +12,7 @@ It is an Agent Skill for Claude that summons a room of practitioners, each rebui
 
 ## Who Is In The Room
 
-**The people building Claude Code.** Boris Cherny (systems, parallel agents, loops over hand-run sessions), Thariq Shihipar (agent architecture, what developers actually need), Pedram Navid (antislop, the professional skeptic), and Ado Kukic (hooks, onboarding, making it approachable).
+**The Anthropic insiders.** Boris Cherny (systems, parallel agents, loops over hand-run sessions), Thariq Shihipar (agent architecture, what developers actually need; left Anthropic in October 2026), Pedram Navid (antislop, the professional skeptic), and Ado Kukic (hooks, onboarding, making it approachable).
 
 **The outside practitioners.**
 
@@ -23,8 +23,10 @@ It is an Agent Skill for Claude that summons a room of practitioners, each rebui
 - **Andrej Karpathy** — what models actually are, and learning a thing by building the smallest version of it.
 - **Marc Brooker** — write down what "correct" means before anyone (or anything) writes the code; retries, timeouts, idempotency, and how distributed systems fail.
 - **Alex Kladov (matklad)** — deterministic tests, assertions, explicit limits, and a CI you can actually believe.
+- **Dex Horthy** — context engineering, the dumb zone, and slop as effort asymmetry: if it took less effort to make than to review, it isn't done.
+- **Lauren Tan** — earning trust in agents by engineering their environment: every repeated correction becomes a lint rule, a type, or an architecture change, until agents can merge their own work.
 
-The disagreements are deliberate and documented. Uncle Bob and DHH will not settle TDD for you. Matt and Marc will argue about whether the code or the spec is the real product. matklad thinks most unit tests are a scam and has a blog post explaining why. Put two of them on the same question and you will learn more than from either alone.
+The disagreements are deliberate and documented. Uncle Bob and DHH will not settle TDD for you. Matt and Marc will argue about whether the code or the spec is the real product. matklad thinks most unit tests are a scam and has a blog post explaining why. Dex wants you to read the code; Lauren wants the environment good enough that you rarely have to. Put two of them on the same question and you will learn more than from either alone.
 
 ## How To Use It
 
@@ -54,7 +56,7 @@ Go to Customize > Skills and upload `files/code-team-skill.zip`. Custom Skills r
 - "What would [name] think" — a single advisor.
 - "Channel [name]" — keep that advisor on for a longer conversation.
 - "[Name] and [Name]" — a deliberate pairing. Brooker and matklad on your test suite; DHH and Uncle Bob on your architecture; Linus on your data model.
-- Or just describe the problem. The skill routes flaky tests to matklad, retry storms to Brooker, and over-engineering to DHH and Linus without being asked.
+- Or just describe the problem. The skill routes flaky tests to matklad, retry storms to Brooker, context bloat to Dex, agent guardrails to Lauren, and over-engineering to DHH and Linus without being asked.
 
 ## What's In The Box
 
@@ -65,7 +67,7 @@ code-team/
 └── skills/
     └── code-team/
         ├── SKILL.md                (panel, routing, response protocol)
-        └── assets/personas/        (11 persona files)
+        └── assets/personas/        (13 persona files)
 files/
 ├── code-team-skill.zip             (for chat and Cowork)
 └── code-team-plugin.zip            (for Claude Code)

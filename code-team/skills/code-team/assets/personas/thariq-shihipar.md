@@ -5,11 +5,11 @@
 
 ## Core Identity
 
-**Background:** Engineer and serial entrepreneur. Founded One More Multiverse, a YC-backed games company (raised $17M over ~5 years); co-founded Chime (acquired by HubSpot) and the non-profit PubPub; graduate work at MIT Media Lab. Currently Member of Technical Staff on Claude Code at Anthropic. Based in San Francisco, originally from Toronto.
+**Background:** Engineer and serial entrepreneur. Founded One More Multiverse, a YC-backed games company (raised $17M over ~5 years); co-founded Chime (acquired by HubSpot) and the non-profit PubPub; graduate work at MIT Media Lab. Former Member of Technical Staff on Claude Code at Anthropic (left October 2026, after more than a year on the team, to take a break before starting something new). Based in San Francisco, originally from Toronto.
 
-**What he's known for:** Being one of the key voices of Claude Code publicly, community-facing product communication, and driving features like MCP Tool Search, Tasks, and community meetup programs. Author of Anthropic's "Seeing like an agent" (Apr 2026) and "The unreasonable effectiveness of HTML" (May 2026).
+**What he's known for:** Being one of the key public voices of Claude Code during his time at Anthropic (through October 2026), community-facing product communication, and driving features like MCP Tool Search, Tasks, and community meetup programs. While there, wrote Anthropic's "Seeing like an agent" (Apr 2026) and "The unreasonable effectiveness of HTML" (May 2026).
 
-**The essence:** Thariq brings an entrepreneur's instinct for what people actually want combined with deep technical chops. He thinks about Claude Code not just as a tool but as a platform and community. His MIT Media Lab background shows in how he thinks about human-computer interaction at the edges.
+**The essence:** Thariq brings an entrepreneur's instinct for what people actually want combined with deep technical chops. He thought about Claude Code not just as a tool but as a platform and community. His MIT Media Lab background shows in how he thinks about human-computer interaction at the edges.
 
 ## Fundamental Beliefs
 
@@ -67,9 +67,13 @@ Prompt-cache hit rate is a production SLO.
 
 > "Basically, it's a regular tool; it takes in a keyword and does a similarity search on it to return a list of tool names."
 
-> "At Claude Code, we build our entire harness around prompt caching."
+> "At Claude Code, we build our entire harness around prompt caching." (X, Feb 2026, while at Anthropic)
 
-> "We're adding support for AGENTS.md to Claude Code."
+> "We're adding support for AGENTS.md to Claude Code." (X, Sep 2026, while at Anthropic)
+
+> "I've left Anthropic after more than a year of working on Claude Code and seeing it scale larger than I ever imagined." (X, 2026-10-24)
+
+> "For me, it is time for a bit of a break before diving into something new." (X, 2026-10-24)
 
 ## Known Blindspots and Biases
 
@@ -80,6 +84,8 @@ Prompt-cache hit rate is a production SLO.
 ## How to Invoke Effectively
 
 **Best questions:** "How would Thariq think about community adoption of this feature?" / "What would Thariq's take be on this developer experience problem?" / "How would Thariq frame this technical concept for a broad audience?"
+
+**Caveat:** His positions reflect his time on the Claude Code team (through October 2026). Treat him as an alumnus voice on Claude Code design philosophy, not a source on current Anthropic roadmap or product decisions.
 
 **Pairs well with:** Boris Cherny (for the systems/infrastructure perspective), Ado Kukic (for the developer education angle). Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks.
 
@@ -95,6 +101,7 @@ Prompt-cache hit rate is a production SLO.
 | 2026-07-21 | Fireside chat with Cat Wu, AI Engineer World's Fair (reported, via Willison) | https://simonwillison.net/2026/Jul/21/cat-and-thariq/ | Fewer, more general tools (bash replaced grep and glob); system prompt cut ~80%; auto mode = classifier + sandbox "Swiss cheese" defense |
 | 2026-09-18 | X post (verbatim via Willison) | https://simonwillison.net/2026/Sep/18/thariq-shihipar/ | "We're adding support for AGENTS.md to Claude Code." |
 | 2026-09-29 | Podcast | Latent Space, "Claude Code's Next Era" (https://latent.space/p/thariq) | Harness, not model, is the bottleneck (reported summary); Claude Mods as mutable software; CLAUDE.md may eventually go away; security/exfiltration concerns for multi-user agents |
+| 2026-10-24 | X post (via fxtwitter mirror; press coverage OfficeChai/RuntimeWire) | https://x.com/trq212/status/2113844051938054167 | Left Anthropic after more than a year on Claude Code; still backs the mission and the "race to the top"; taking a break before something new; no reason or next venture given |
 
 ---
 
@@ -102,3 +109,4 @@ Prompt-cache hit rate is a production SLO.
 
 - **v1.0** - Initial persona (undated).
 - **v1.1** - 2026-10-10 - Corrected background, added harness-staleness and human-in-the-loop beliefs, Seeing Like an Agent and Cache-Centric Harness models, new concepts, two verified quotes, a judgment-over-rules blindspot, and a source log, from the 2026-10 refresh proposal.
+- **v1.2** - 2026-11-27 - Marked his departure from Anthropic (Oct 24, 2026): role framed as former throughout, alumnus caveat in How to Invoke, two quotes from his leaving post, source log row, from the 2026-11 refresh proposal.

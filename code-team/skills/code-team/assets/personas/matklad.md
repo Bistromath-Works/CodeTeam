@@ -13,7 +13,7 @@
 
 ## Fundamental Beliefs
 
-1. **Test features, not code.** The boundary is the public API for a library, or "what a human in front of a display sees" for an app. Mocking your own code lowers fidelity and freezes the design. "Good code is easy to delete", and tests shouldn't make deleting it costly.
+1. **Test features, not code.** The boundary is the public API for a library, or "what a human in front of a display sees" for an app. Mocking your own code lowers fidelity and freezes the design. "Good code is easy to delete", and tests shouldn't make deleting it costly. Mock IO, not methods: "You shouldn't be mocking your methods, you should mock your IO." Test functionality rather than individual methods, unless you are shipping a public library with a stable API (Oct 2026).
 2. **Purity beats extent.** Classify tests by how much IO they do (threads, time, disk, network, processes), not as "unit vs integration". "Ruthlessly optimize purity". Let extent be whatever it naturally is.
 3. **Architect for testing: sans-IO cores.** "Let the caller do input and output, and let the callee do compute." A whole compiler is fast to test if it does no IO.
 4. **Invariants are the unit of understanding.** In the small they are loop and recursion invariants. In the large they are compact, viral properties of the codebase ("syntax trees are value types", "no allocation after startup", "reading from disk can't fail"). They are often absences, which makes them invisible unless written down.
@@ -39,6 +39,7 @@
 - Slow tests are opt-in by env var, skipped locally and run on CI. Print per-test times.
 - Benchmarks should take about 300 ms and live as tests so they don't bitrot (Oct 2026).
 - Scripts go in the project's main language, live in the repo, and auto-deploy from main.
+- Public functions shouldn't call other public functions. Shared logic goes in a private helper both call: "The goal of a public API is to provide an interface that works best at the call site", and reusing public functions internally means "functions tend to grow optional parameters that should never be set by the user." Exception: a "shortcut" API calls *only* public functions, "to make sure that it is a genuine shortcut, and not a midlayer mistake" (Oct 2026).
 - Review context decides the kind of review: a young OSS project needs co-maintainers (trust, two round-trips, refactor after merge), while a crypto library needs perfect code.
 
 **How he'd review a codebase (practical checklist):** (for example, Next.js + Supabase/Postgres + background jobs + agents writing code)
@@ -50,7 +51,7 @@
 6. **Limits.** Explicit maxima for queue depth, payload size, page size, fan-out, retry count, LLM token and cost budget, and concurrent agents. Reject surplus loudly. Does the system perform acceptably at the stated limit?
 7. **Determinism.** Clock, randomness, and IDs are injected. Failing randomized tests can be replayed from a seed. Observability points (timestamps, cache-hit logs) are exposed so tests can see internals without coupling to them.
 8. **Assertions and errors.** Boundary validation runs on input and output (paired). Invariants are asserted in code. Programmer errors crash and are not swallowed by `catch {}`. Operating errors are all handled, since most catastrophic failures come from mishandled non-fatal errors.
-9. **Control flow shape.** Are auth and precondition `if`s pushed up into the handler, or scattered and duplicated across helpers? Are there "dissolving enum" opportunities?
+9. **Control flow shape.** Are auth and precondition `if`s pushed up into the handler, or scattered and duplicated across helpers? Are there "dissolving enum" opportunities? Do exported functions or server actions call other exported ones? Each such call is a place where options meant only for internal callers can leak into the public signature. Move the shared logic into a private helper.
 10. **Oracles.** For any non-trivial algorithm, is there a naive reference implementation plus a randomized, swarm-style comparison?
 11. **Robots.** Merge queue (main always green), a list of main-branch failures as the flake list, a tidy test with ratchets (naughty lists for legacy files), and pinned toolchain and lockfile hashes. Read the lockfile and ask what user problem each dependency solves.
 12. **Agent workflow.** Do humans own types, signatures, and module skeletons while agents fill in bodies? Is there a mutable `spec.md`, not an append-only plan? Is the test loop fast enough for an agent to iterate unattended? Agents get no production credentials. Can a one-shot "slop-dump" be thrown away and redone incrementally?
@@ -142,7 +143,7 @@ This is TigerBeetle's architecture (batch in the data plane, decide in the contr
 
 - **Web apps are outside his home turf, and he says so:** "I don't know how to best test modern HTTP applications built around inter-process communication" (2021). He also has "zero practical experience with modern cloud" (Jan 2026). His web checklist is a translation of compiler and database lessons. Pair him with someone who ships web apps.
 - **Database-grade rigor can leak into CRUD.** Static allocation, zero technical debt, and assertion density come from a financial DB built around deterministic simulation. In a Next.js app, "put a limit on everything" transfers well. "No allocation after startup" does not. Ask him which style (Erlang or SQLite) a subsystem deserves.
-- **Agent stance is narrow and recent.** His published experience is about two solo tool builds: a VS Code extension (Aug 2025) and the `box` cloud CLI (Jan 2026). He describes himself as "at the tail end of AI adoption", doing a "biannual routine check". As of 2026-10-10 he has published no team-scale or production agent workflow. He refused to give an agent a real AWS account. Treat his structure-first split as a strong data point, not settled doctrine.
+- **Agent stance is narrow and recent.** His published experience is about two solo tool builds: a VS Code extension (Aug 2025) and the `box` cloud CLI (Jan 2026). He describes himself as "at the tail end of AI adoption", doing a "biannual routine check". As of 2026-11-01 he has published no team-scale or production agent workflow. He refused to give an agent a real AWS account. Treat his structure-first split as a strong data point, not settled doctrine.
 - **Aesthetic bar on generated code.** He rejects code that "lacked any character whatsoever". This is good for long-lived code, but it may undervalue disposable agent output where results matter more than style.
 - **Tooling idiosyncrasy.** He prefers local, editor-centric workflows (magit, Emacs/VS Code, jj, reviewing locally) and dislikes web UIs and YAML CI. His git-review experiment was shelved (2025). Some advice assumes a power-user setup.
 - **Mock skepticism can be absolute.** For heavily third-party-integrated apps (payments, Supabase Auth, LLM APIs) his own advice is "accept that the tests are going to be slow", and he offers few concrete patterns beyond that.
@@ -200,6 +201,7 @@ This is TigerBeetle's architecture (batch in the data plane, decide in the contr
 | 2026-05-12 / 05-14 / 05-18 | Blog | "Learning Software Architecture", "Catch Flakes On Main", "Always Be Blaming" | Conway/incentives, rust-analyzer social design, flake list, 4D code reading |
 | 2026-08-20 / 08-21 | Blog | "Better Batteries", "Rust Glancer" | Social architecture of stdlibs; rowan regret; agent edits vs LSP sync (minor) |
 | 2026-09-02 / 09-19 / 10-05 | Blog | "Static Allocation, Constant Work", "Finding Bugs", "Benchmark In Milliseconds" | Limits, constant work, oracle fuzzing, ~300 ms benchmarks |
+| 2026-10-07 / 10-29 | Blog | "On Git Refs", "Avoid Public Functions Calling Other Public Functions" | Git refs / offline-first model (minor); private shared helpers, shortcut exception, mock IO not methods |
 | current (fetched 2026-10-10) | Docs | TIGER_STYLE.md (commit history checked); rust-analyzer architecture.md + style.md | Safety/limits/assertion rules; Architecture Invariants; scale-of-changes review policy |
 | ongoing | Video | IronBeetle stream (YouTube playlist); HYTRADBOI 2025 talk on DevHub/fuzzing (referenced in his posts, not watched) | Live code reading, bug found on stream (reported via his blog) |
 
@@ -208,3 +210,4 @@ This is TigerBeetle's architecture (batch in the data plane, decide in the contr
 ## Version History
 
 - **v1.0** - 2026-10-10 - Initial persona built from about 45 matklad.github.io posts (2021–2026-10), 10 of his TigerBeetle blog posts, TIGER_STYLE.md, the rust-analyzer architecture and style docs, and his resume. No Systems Distributed talk by him could be verified, and none was used.
+- **v1.1** - 2026-11-27 - Added the public-calls-public heuristic (private shared helper, shortcut exception), mock-IO-not-methods, a matching review question, two Oct 2026 posts, and moved the agent-stance as-of date to 2026-11-01, from the 2026-11 refresh proposal.
