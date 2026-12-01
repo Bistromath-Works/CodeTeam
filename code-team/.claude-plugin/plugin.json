@@ -1,7 +1,7 @@
 {
   "name": "code-team",
-  "version": "2.2.0",
-  "description": "A summonable engineering panel: four Anthropic insiders who shaped Claude Code (Boris Cherny, Thariq Shihipar, Pedram Navid, Ado Kukic) plus nine outside practitioners (Matt Pocock, Uncle Bob, DHH, Linus Torvalds, Andrej Karpathy, Marc Brooker, matklad, Dex Horthy, Lauren Tan) for architecture, testing, AI coding workflows, context engineering, agent trust, correctness, and code review.",
+  "version": "2.3.0",
+  "description": "A summonable engineering panel: three Anthropic insiders who shaped Claude Code (Boris Cherny, Thariq Shihipar, Pedram Navid) plus nine outside practitioners (Matt Pocock, Uncle Bob, DHH, Linus Torvalds, Andrej Karpathy, Marc Brooker, matklad, Dex Horthy, Lauren Tan) for architecture, testing, AI coding workflows, context engineering, agent trust, correctness, and code review. Two Advisory Board members, Naval Ravikant and Douglas Hubbard, are seated with the team; their persona files load from the separate advisory-board skill when it is installed.",
   "author": {
     "name": "Eirik Rorvig"
   },

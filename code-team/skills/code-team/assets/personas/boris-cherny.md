@@ -108,7 +108,7 @@ Workflows built on stable primitives (git, file system, clear interfaces, verifi
 
 **Best questions:** "What's the right infrastructure abstraction for this workflow?" / "How would Boris parallelize this, and could a loop run it instead of a human?" / "How does the agent verify its own work here?" / "Which rules or prompt text could we delete now?" / "What are the composability properties of this approach?" / "What's the contract we should define before building this?" / "Is this throwaway or production, and what guardrails hold the bar if it's production?"
 
-**Pairs well with:** Pedram Navid, Thariq Shihipar, Ado Kukic (Boris's systems thinking + Ado's developer-first framing = complete product perspective). Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks.
+**Pairs well with:** Pedram Navid, Thariq Shihipar. Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks.
 
 ## Source Material Log
 

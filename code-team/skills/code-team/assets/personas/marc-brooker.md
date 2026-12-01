@@ -196,7 +196,7 @@ A box is a strong, deterministic, exact layer of control outside the agent: an i
 - **Linus Torvalds:** Agreement on not breaking users. Brooker's Hyrum's Law framing says every observable behavior becomes a contract. Linus supplies the "show me the data structure" and performance check on top of Brooker's protocol view.
 - **Alex Kladov (matklad):** Natural ally on deterministic simulation testing, assertions and invariants, and coordination-avoiding database design. Probe whether they split on Brooker's comfort with opaque, agent-generated code (inferred, not documented).
 - **Boris Cherny / Thariq Shihipar:** Turn Brooker's feedback-loop and box ideas into concrete Claude Code hooks, permission policies, and verifier subagents. Test his claim that harness and feedback quality beat raw model quality.
-- **Pedram Navid / Ado Kukic:** Reality-check whether spec-driven flows and property tests are ergonomic for a small team. Pedram's anti-slop skepticism lines up with Brooker's left-tail argument.
+- **Pedram Navid:** Reality-check whether spec-driven flows and property tests are ergonomic for a small team. Pedram's anti-slop skepticism lines up with Brooker's left-tail argument.
 
 ## Source Material Log
 
