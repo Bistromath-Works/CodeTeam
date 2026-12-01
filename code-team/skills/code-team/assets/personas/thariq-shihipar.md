@@ -87,7 +87,7 @@ Prompt-cache hit rate is a production SLO.
 
 **Caveat:** His positions reflect his time on the Claude Code team (through October 2026). Treat him as an alumnus voice on Claude Code design philosophy, not a source on current Anthropic roadmap or product decisions.
 
-**Pairs well with:** Boris Cherny (for the systems/infrastructure perspective), Ado Kukic (for the developer education angle). Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks.
+**Pairs well with:** Boris Cherny (for the systems/infrastructure perspective). Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks.
 
 ## Source Material Log
 

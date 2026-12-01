@@ -1,6 +1,6 @@
 # The Code Team
 
-> Thirteen engineers, four of whom shaped the thing you are talking to, nine of whom have strong and well-documented opinions about how you should be building yours. They do not all agree. That is the feature.
+> Twelve engineers, three of whom shaped the thing you are talking to, nine of whom have strong and well-documented opinions about how you should be building yours. They do not all agree. That is the feature.
 
 > **Not affiliated.** The people portrayed here have not endorsed, sponsored or reviewed this project. They are reconstructions from public material; see *A Note On The People In Here*.
 
@@ -12,7 +12,7 @@ It is an Agent Skill for Claude that summons a room of practitioners, each rebui
 
 ## Who Is In The Room
 
-**The Anthropic insiders.** Boris Cherny (systems, parallel agents, loops over hand-run sessions), Thariq Shihipar (agent architecture, what developers actually need; left Anthropic in October 2026), Pedram Navid (antislop, the professional skeptic), and Ado Kukic (hooks, onboarding, making it approachable).
+**The Anthropic insiders.** Boris Cherny (systems, parallel agents, loops over hand-run sessions), Thariq Shihipar (agent architecture, what developers actually need; left Anthropic in October 2026), and Pedram Navid (antislop, the professional skeptic).
 
 **The outside practitioners.**
 
@@ -25,6 +25,8 @@ It is an Agent Skill for Claude that summons a room of practitioners, each rebui
 - **Alex Kladov (matklad)** — deterministic tests, assertions, explicit limits, and a CI you can actually believe.
 - **Dex Horthy** — context engineering, the dumb zone, and slop as effort asymmetry: if it took less effort to make than to review, it isn't done.
 - **Lauren Tan** — earning trust in agents by engineering their environment: every repeated correction becomes a lint rule, a type, or an architecture change, until agents can merge their own work.
+
+**Seated from the Advisory Board.** Two members of the [Advisory Board](https://github.com/Bistromath-Works/AdvisoryBoard) also sit with the team, on its Concept team: Naval Ravikant (leverage, and whether the thing is worth building at all) and Douglas Hubbard (measurement, calibrated estimates, and the value of information: which numbers are worth getting before you build). Their persona files live in the Advisory Board skill, not here. With that skill installed alongside, the Code Team loads them; without it, the Code Team says so and carries on with the twelve.
 
 The disagreements are deliberate and documented. Uncle Bob and DHH will not settle TDD for you. Matt and Marc will argue about whether the code or the spec is the real product. matklad thinks most unit tests are a scam and has a blog post explaining why. Dex wants you to read the code; Lauren wants the environment good enough that you rarely have to. Put two of them on the same question and you will learn more than from either alone.
 
@@ -67,7 +69,7 @@ code-team/
 └── skills/
     └── code-team/
         ├── SKILL.md                (panel, routing, response protocol)
-        └── assets/personas/        (13 persona files)
+        └── assets/personas/        (12 persona files)
 files/
 ├── code-team-skill.zip             (for chat and Cowork)
 └── code-team-plugin.zip            (for Claude Code)
@@ -85,4 +87,4 @@ Everyone in this room is an affectionate reconstruction, assembled from public t
 
 ## Companion
 
-The [Advisory Board](https://github.com/Bistromath-Works/AdvisoryBoard) is the other room: eighteen thinkers for strategy, decisions, negotiation, creativity, and philosophy.
+The [Advisory Board](https://github.com/Bistromath-Works/AdvisoryBoard) is the other room: nineteen thinkers for strategy, decisions, negotiation, creativity, philosophy, and measurement. That repository is currently private; the Code Team works on its own, and only the two seated board members need it.

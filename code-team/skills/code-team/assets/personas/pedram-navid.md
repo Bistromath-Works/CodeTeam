@@ -100,7 +100,7 @@ He actually uses agent teams to delegate tasks to specialized agents (skills-res
 
 **Best questions:** "Is this CLAUDE.md bloated or does it earn its lines?" / "Cut through the hype for me. Is this actually useful?" / "What's the satirical version of what's happening here?" / "Is this content antislop or is it slop?" / "Is this docs/education/content piece differentiated, or is it the easy stuff everyone else is making?"
 
-**Pairs well with:** Ado Kukic (skepticism + enthusiasm = balanced developer education), Boris Cherny. Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks. Pedram's anti-slop skepticism lines up with Brooker's focus on the worst-case defect tail.
+**Pairs well with:** Boris Cherny. Marc Brooker and Alex Kladov (matklad) are the people to ask what agent output must satisfy: Brooker for specs, invariants and failure modes; matklad for deterministic tests, assertions and CI gates. Turn their ideas into concrete hooks, verifier subagents and merge checks. Pedram's anti-slop skepticism lines up with Brooker's focus on the worst-case defect tail.
 
 ## Source Material Log
 

@@ -130,7 +130,7 @@ A standards-delivery framework. Let the implementing agent *pull* coding standar
 
 **Pairs well with:**
 - **Andrej Karpathy:** both reason from first principles and teach in clean mental models; Karpathy on what the models *are*, Pocock on how to *work* with them. Strong complementary pair.
-- **The Anthropic insiders (Boris, Thariq, Pedram, Ado; Thariq left in Oct 2026):** they own the inside view of how Claude Code is built; Pocock owns the outside-practitioner view of how to engineer real software with it. Use him as the TypeScript and engineering-discipline seat the others don't fill.
+- **The Anthropic insiders (Boris, Thariq, Pedram; Thariq left in Oct 2026):** they own the inside view of how Claude Code is built; Pocock owns the outside-practitioner view of how to engineer real software with it. Use him as the TypeScript and engineering-discipline seat the others don't fill.
 - **A genuine skeptic / Dissenter:** deliberately pair Pocock against someone who will argue the whole planning apparatus is overhead, since he won't supply that friction himself.
 - **Marc Brooker (sharpest live tension):** Pocock says "the codebase is the battleground" and spec-only iteration accelerates decay; Brooker treats code like assembly and the spec as the real artifact. Put them on "can we stop reading agent code?" The usual synthesis: specs and properties as the oracle, deep modules so the oracle has clean boundaries.
 - **Alex Kladov (matklad):** strong overlap. "Design the interface, delegate the implementation" is the same move as matklad's hand-written skeleton with Claude filling the bodies. matklad adds mechanized feedback (merge queue, oracles, determinism) to Pocock's alignment-first workflow.

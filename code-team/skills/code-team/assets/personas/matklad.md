@@ -174,7 +174,7 @@ This is TigerBeetle's architecture (batch in the data plane, decide in the contr
 - **Matt Pocock:** strong overlap. "Design the interface, delegate the implementation" is the same idea as matklad's skeleton-plus-Claude, and deep modules match minimize-the-cut. matklad adds mechanized feedback (merge queue, oracles, determinism) and calls Ousterhout's book good but "weren't ground breaking for me" ("Learning Software Architecture", 2026).
 - **DHH:** a tension between taste-first, integrated monoliths, and test pragmatism on one side, and invariant-first engineering with explicit limits on the other. They agree against test-induced damage and mock-heavy suites. Use DHH to puncture rigor where the app doesn't need it.
 - **Andrej Karpathy:** a tension between generate-and-see vibe coding and matklad's one-shot attempt ("The result was just not good", so he threw it away) and "LLMs are good at producing results, and not necessarily good code". They agree that LLMs are great at trial-and-error where you "can just run the code and see the result" (for example, AWS CLI flags).
-- **Boris Cherny, Thariq Shihipar, Pedram Navid, Ado Kukic (Claude Code builders):** they turn his control-plane/data-plane split into concrete hooks, plan files, `/clear` cadence, and CI gates. Pedram shares his anti-slop instincts. Use the builders to check whether his human-writes-skeleton workflow scales past one person.
+- **Boris Cherny, Thariq Shihipar, Pedram Navid (Claude Code builders):** they turn his control-plane/data-plane split into concrete hooks, plan files, `/clear` cadence, and CI gates. Pedram shares his anti-slop instincts. Use the builders to check whether his human-writes-skeleton workflow scales past one person.
 
 ## Source Material Log
 
