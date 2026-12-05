@@ -12,8 +12,9 @@ Every persona response is required to begin with a disclosure line, for example 
 
 ## What this is
 
-Boardroom is an [Agent Plugin](https://cursor.com/docs/plugins). It packages two skills:
+Boardroom is an [Agent Plugin](https://cursor.com/docs/plugins). It packages three skills:
 
+- **onboarding** — the first-use greeting. The other two skills deliver the same greeting, so it shows up even when this skill is not the one that loaded.
 - **advisory-board** — a 19-person advisory board for strategy, negotiation, creativity, philosophy, science, and measurement. With the code team, the plugin covers 31 unique people.
 - **code-team** — twelve engineers for architecture, testing, AI coding workflows, and review. Naval Ravikant and Douglas Hubbard also sit on its Concept team. Their files live in the advisory-board skill inside this same plugin, and the code-team skill loads them from there.
 
@@ -57,7 +58,10 @@ boardroom/
 ├── plugin.json
 ├── README.md
 ├── LICENSE
+├── scripts/check-personas
+├── tests/scenarios.md
 └── skills/
+    ├── onboarding/SKILL.md
     ├── advisory-board/
     │   ├── SKILL.md
     │   ├── references/pairings.md
@@ -66,6 +70,8 @@ boardroom/
         ├── SKILL.md
         └── assets/personas/        (12 persona files)
 ```
+
+`python3 boardroom/scripts/check-personas` checks the disclaimers and that quoted lines in persona files cite a source. Pull requests that touch `boardroom/` run it.
 
 Naval Ravikant and Douglas Hubbard are `skills/advisory-board/assets/personas/naval-ravikant.md` and `douglas-hubbard.md`.
 

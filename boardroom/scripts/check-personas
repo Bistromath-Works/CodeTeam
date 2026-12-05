@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Guardrails for the boardroom plugin. Python stdlib only.
+
+Fails when a persona file drops the required disclaimer or the opening
+disclosure instruction, when a blockquote or a line that is only a quotation
+has no source citation, or when plugin.json's description drops the disclaimer.
+
+Signature phrases and example questions inside list items are not quotations
+presented as sourced speech, and this script does not treat them as quoted lines.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DISCLAIMER_SENTENCE = "This is an AI reconstruction of"
+DISCLOSURE = "[AI reconstruction of"
+DISCLOSURE_END = "not the real person]"
+PLUGIN_MARKERS = (
+    "AI reconstruction",
+    "not the real people",
+    "endorsed, sponsored, or reviewed",
+)
+CITATION = re.compile(r"\([^)]{4,}\)")
+BARE_QUOTE = re.compile(r'^[\"“].+[\"”]\s*(\([^)]*\))?\s*$')
+
+
+def citation(line: str) -> bool:
+    return CITATION.search(line) is not None
+
+
+def check_plugin(errors: list[str]) -> None:
+    path = ROOT / "plugin.json"
+    try:
+        description = json.loads(path.read_text())["description"]
+    except (OSError, json.JSONDecodeError, KeyError) as exc:
+        errors.append(f"plugin.json: unreadable description ({exc})")
+        return
+    if not isinstance(description, str):
+        errors.append("plugin.json: description is not a string")
+        return
+    missing = [marker for marker in PLUGIN_MARKERS if marker not in description]
+    if missing:
+        errors.append(
+            "plugin.json: description is missing the disclaimer ("
+            + ", ".join(missing)
+            + ")"
+        )
+
+
+def check_persona(path: Path, errors: list[str]) -> None:
+    text = path.read_text()
+    rel = path.relative_to(ROOT)
+    head = "\n".join(text.splitlines()[:8])
+    if DISCLAIMER_SENTENCE not in head or "has not endorsed, sponsored, or reviewed" not in head:
+        errors.append(f"{rel}: disclaimer sentence is not under the title")
+    if DISCLOSURE not in head or DISCLOSURE_END not in head:
+        errors.append(f"{rel}: opening-disclosure instruction is not under the title")
+    for number, line in enumerate(text.splitlines(), 1):
+        stripped = line.strip()
+        quoted = stripped.startswith(">") or BARE_QUOTE.match(stripped) is not None
+        if not quoted:
+            continue
+        if '"' not in stripped and "“" not in stripped and "”" not in stripped:
+            continue
+        if not citation(stripped):
+            errors.append(f"{rel}:{number}: quoted line has no source citation")
+
+
+def main() -> int:
+    errors: list[str] = []
+    check_plugin(errors)
+    personas = sorted((ROOT / "skills").glob("*/assets/personas/*.md"))
+    if len(personas) != 31:
+        errors.append(f"expected 31 persona files, found {len(personas)}")
+    for path in personas:
+        check_persona(path, errors)
+    if errors:
+        print(f"boardroom check failed ({len(errors)})", file=sys.stderr)
+        for error in errors:
+            print(error, file=sys.stderr)
+        return 1
+    print(f"boardroom check passed ({len(personas)} persona files)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
