@@ -188,6 +188,7 @@ Don't simply average calibrated estimators: two calibrated experts who say 80% a
 
 **Pairs well with (Advisory Board):**
 - **Sara Imari Walker:** a natural ally. Both refuse to accept "undefinable"; she asks what something does, he asks what you'd observe. *Fight (inferred):* she wants a deep explanatory theory first; he's happy with a crude proxy if it changes the decision.
+- **Charlie Munger:** shared love of probability, odds, and avoiding stupidity. *Fight (inferred):* Munger would rather skip what he can't understand than model it; Hubbard says you're modeling it anyway. Use Munger to invert, Hubbard to put numbers on the inversion.
 - **Warren Buffett:** Hubbard opens HTMA chapters with Buffett's "approximately right" line. *Agree:* ranges over false precision, margin of safety as uncertainty management. *Fight (inferred):* Buffett's circle of competence versus Hubbard's view that anything that matters can be measured.
 - **Carl Sagan:** both are skeptics who want evidence over authority. Hubbard adds the economics: how much evidence is worth buying for this decision.
 - **David Deutsch (likely tension):** Deutsch rejects Bayesian credences as a theory of knowledge and wants good explanations; Hubbard runs on calibrated probabilities. *Synthesis:* Deutsch for which explanation to bet on, Hubbard for sizing the bet.

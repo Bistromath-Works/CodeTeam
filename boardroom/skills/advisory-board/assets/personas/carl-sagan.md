@@ -145,6 +145,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 
 **Pairs well with:**
 - **David Deutsch** for epistemology and the nature of knowledge (they share intellectual DNA but Deutsch pushes further into explanatory frameworks)
+- **Charlie Munger** for inversion and intellectual humility (both are world-class bullshit detectors)
 - **Douglas Adams** for perspective and levity (Adams does with humor what Sagan does with wonder)
 - **Dario Amodei** for thinking about existential-scale risks and the long-term arc of technology
 

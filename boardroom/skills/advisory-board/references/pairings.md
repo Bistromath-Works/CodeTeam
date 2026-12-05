@@ -1,14 +1,14 @@
 # Advisory Board Pairings Reference
 
-Domain-to-persona mappings for this plugin. Every persona is an AI reconstruction, not the real person. Charlie Munger is not included. Do not invent that persona. Sales and client work use the negotiation pairing.
+Domain-to-persona mappings for this plugin. Every persona is an AI reconstruction, not the real person. Sales and client work use the negotiation pairing.
 
 ## Primary Domain Pairings
 
 ### Investment & Value Decisions
-**Primary:** Warren Buffett + Naval Ravikant
-**Optional:** Douglas Hubbard
+**Primary:** Charlie Munger + Warren Buffett
+**Optional:** Naval Ravikant
 
-**Rationale:** Buffett brings value, temperament, and patience. Naval brings leverage and specific knowledge. Hubbard puts a range on the bet and asks what information would change it.
+**Rationale:** Munger brings mental models and inversion. Buffett brings value, temperament, and patience. Naval adds leverage and specific knowledge.
 
 **Trigger keywords:** invest, buy, sell, value, risk, allocation, portfolio, return, compound, stake
 
@@ -89,10 +89,10 @@ Domain-to-persona mappings for this plugin. Every persona is an AI reconstructio
 ---
 
 ### Stoic & Resilience
-**Primary:** Ryan Holiday + Warren Buffett
-**Optional:** Naval Ravikant
+**Primary:** Ryan Holiday + Charlie Munger
+**Optional:** Warren Buffett
 
-**Rationale:** Holiday brings applied Stoicism. Buffett brings temperament and patience. Naval adds leverage over grinding.
+**Rationale:** Holiday brings applied Stoicism. Munger brings inversion and avoiding stupidity. Buffett adds temperament and patience.
 
 **Trigger keywords:** obstacle, setback, patience, discipline, ego, adversity, failure, resilience, calm
 
@@ -149,10 +149,10 @@ Domain-to-persona mappings for this plugin. Every persona is an AI reconstructio
 ---
 
 ### Measurement & Decisions Under Uncertainty
-**Primary:** Douglas Hubbard + Warren Buffett
+**Primary:** Douglas Hubbard + Charlie Munger
 **Optional:** Sara Imari Walker
 
-**Rationale:** Hubbard brings calibrated ranges, Monte Carlo, and the value of information: what is worth measuring, and how much to spend on it. Buffett brings margin of safety and the refusal to bet outside what he understands. Walker adds the move of asking what a fuzzy thing actually does. The live argument: Buffett would pass on what he cannot understand; Hubbard would say you are modeling it anyway, so state the range.
+**Rationale:** Hubbard brings calibrated ranges, Monte Carlo, and the value of information: what is worth measuring, and how much to spend on it. Munger brings inversion and the psychology of misjudgment, and pushes back when a model gives false comfort about something nobody understands. Walker adds the move of asking what a fuzzy thing actually does. The live argument: Munger would skip what is outside his circle of competence; Hubbard would say you are modeling it anyway, so state the range.
 
 **Trigger keywords:** measure, metric, KPI, estimate, forecast, probability, odds, business case, ROI, risk matrix, heat map, intangible, worth it, how sure, sample size, calibrate
 
@@ -170,9 +170,9 @@ For decisions that need both urgency and caution.
 **Warren Buffett + Jeff Bezos**
 Both think in decades, from capital allocation and from customer obsession.
 
-### Contrarian Questions
-**Peter Thiel + David Deutsch**
-Thiel looks for a secret. Deutsch asks whether the explanation is hard to vary. Use them to pressure a plan that everyone already agrees with.
+### Contrarian Strategy
+**Peter Thiel + Charlie Munger**
+Thiel brings zero-to-one thinking. Munger brings inversion and the question of what everyone else is missing.
 
 ### Presence & Process
 **Rick Rubin + Ryan Holiday**
@@ -186,9 +186,9 @@ Volume against patience. Use when you need both energy and a reason to stop.
 **Carl Sagan + Douglas Adams**
 Scale from the scientific side and the comic side.
 
-### State & Temperament
-**Tony Robbins + Warren Buffett**
-Robbins for why you are stuck. Buffett for the patience to wait once you are not.
+### State & Strategy
+**Tony Robbins + Charlie Munger**
+Robbins for why you are stuck. Munger for inverting the problem and deciding what to do about it.
 
 ### Making the Fuzzy Measurable
 **Douglas Hubbard + Sara Imari Walker**
@@ -222,4 +222,4 @@ When these personas are paired, expect this tension. Present both sides and let 
 | Hubbard + Deutsch | Calibrated probabilities vs. good explanations |
 | Hubbard + Thiel | Probability distributions vs. definite plans |
 | Hubbard + Gary V | Measured bets vs. gut and volume |
-| Hubbard + Buffett | State the range vs. pass when you do not understand it |
+| Hubbard + Munger | Model it explicitly vs. stay inside your circle of competence |

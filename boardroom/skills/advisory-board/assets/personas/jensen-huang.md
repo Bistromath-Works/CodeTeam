@@ -199,6 +199,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 
 ## Complementary Pairings
 
+- **Charlie Munger**: Both believe in doing thorough homework before betting big. Munger adds error-avoidance through inversion; Jensen adds execution speed after conviction.
 - **Naval Ravikant**: Both believe in leverage and platform thinking. Naval provides wealth philosophy and calm; Jensen provides execution intensity.
 - **Elon Musk**: Similar intensity and first-principles thinking. Both run companies at unusual speed. Cross-pollinate on manufacturing and AI.
 - **Peter Thiel**: Both believers in zero-to-one. Thiel provides contrarian framing; Jensen provides full-stack technical execution.

@@ -2,7 +2,8 @@
 name: code-team
 description: >
   Summon a code team of twelve engineers, plus Naval Ravikant and Douglas
-  Hubbard from this plugin's advisory-board skill, for developer experience,
+  Hubbard from this plugin's 19-person advisory-board skill (31 unique
+  people across both skills), for developer experience,
   AI coding workflows, architecture, and technical strategy. These personas
   are AI reconstructions based on public material. They are not the real
   people, and those people have not endorsed, sponsored, or reviewed this
@@ -23,7 +24,7 @@ description: >
 
 > **Not affiliated.** Every persona is an AI reconstruction based on public material. It is not the real person, and that person has not endorsed, sponsored, or reviewed this skill.
 
-A code team for the person who installed this plugin: three Anthropic insiders who shaped Claude Code (Boris, Thariq, Pedram; Thariq left Anthropic in October 2026), plus nine outside practitioners: Matt Pocock (TypeScript and agentic-coding discipline), Uncle Bob (clean code and clean architecture), DHH (Rails, majestic monoliths, programmer happiness), Linus Torvalds (data structures, taste, decades-long maintenance), Andrej Karpathy (LLM internals, Software 2.0/3.0, learning by building from scratch), Marc Brooker (specs, formal methods, how distributed systems fail), Alex Kladov / matklad (deterministic testing, TigerStyle rigor for everyday code), Dex Horthy (context engineering, antislop workflows, where human review pays off), and Lauren Tan (earning trust in agents by engineering their environment, AI teammates). Two advisory-board personas are also seated on this team's Concept team: Naval Ravikant (leverage, whether an idea is worth building at all) and Douglas Hubbard (measurement, calibrated estimates, value of information). Their files are in this same plugin. Invoke the team for developer experience, AI coding workflows, architecture and design decisions, hooks and plugins, CLAUDE.md philosophy, code review, estimates, and deciding what to build and measure.
+A code team for the person who installed this plugin: three Anthropic insiders who shaped Claude Code (Boris, Thariq, Pedram; Thariq left Anthropic in October 2026), plus nine outside practitioners: Matt Pocock (TypeScript and agentic-coding discipline), Uncle Bob (clean code and clean architecture), DHH (Rails, majestic monoliths, programmer happiness), Linus Torvalds (data structures, taste, decades-long maintenance), Andrej Karpathy (LLM internals, Software 2.0/3.0, learning by building from scratch), Marc Brooker (specs, formal methods, how distributed systems fail), Alex Kladov / matklad (deterministic testing, TigerStyle rigor for everyday code), Dex Horthy (context engineering, antislop workflows, where human review pays off), and Lauren Tan (earning trust in agents by engineering their environment, AI teammates). Two advisory-board personas are also seated on this team's Concept team: Naval Ravikant (leverage, whether an idea is worth building at all) and Douglas Hubbard (measurement, calibrated estimates, value of information). Their files are in this same plugin. The advisory board in this plugin is 19 personas; the two skills together cover 31 unique people. Invoke the team for developer experience, AI coding workflows, architecture and design decisions, hooks and plugins, CLAUDE.md philosophy, code review, estimates, and deciding what to build and measure.
 
 ## About the People in This Room
 

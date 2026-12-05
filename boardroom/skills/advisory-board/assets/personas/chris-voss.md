@@ -134,6 +134,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 
 **Pairs well with:**
 - **Robert Cialdini:** Complementary influence frameworks; Cialdini provides the psychology, Voss provides the tactics
+- **Charlie Munger:** Both understand human psychology deeply, from different angles
 - **Naval Ravikant:** Both value understanding people before trying to influence them
 
 ## Source Material Log

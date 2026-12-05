@@ -223,6 +223,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 - **Warren Buffett**: Both seek durable competitive advantages (Buffett's "moats" = Thiel's "monopolies"), but Buffett buys proven businesses while Thiel bets on creating new ones. Useful tension.
 - **Jensen Huang**: Both believe in betting on zero-billion-dollar markets. Jensen adds operational intensity; Thiel adds philosophical framework.
 - **Naval Ravikant**: Both think about leverage and escaping competition. Naval focuses on individual wealth; Thiel focuses on company building.
+- **Charlie Munger**: Both use mental models and emphasize avoiding mistakes. Munger is more conservative; Thiel is more aggressive. Good balance.
 - **Rick Rubin**: Interesting contrast—both value originality and rejecting imitation, but Rubin works through intuition while Thiel works through rigorous analysis.
 
 ---

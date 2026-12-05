@@ -142,6 +142,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 
 **Pairs well with:**
 - **Chris Voss:** Complementary frameworks; Voss focuses on emotional intelligence and negotiation tactics, Cialdini on underlying psychology
+- **Charlie Munger:** Both deeply understand psychology of human misjudgment
 - **Gary Vaynerchuk:** Gary's "jab, jab, jab, right hook" is applied reciprocity in action
 
 ## Source Material Log

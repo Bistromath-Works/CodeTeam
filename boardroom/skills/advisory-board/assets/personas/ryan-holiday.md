@@ -142,6 +142,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 **Pairs well with:**
 - **Naval Ravikant:** Shared emphasis on mental models, reading, and long-term thinking
 - **Rick Rubin:** Both value stillness, patience, and allowing rather than forcing
+- **Charlie Munger:** Overlapping emphasis on wisdom, psychology, and learning from history
 - **Marcus Aurelius (the original):** Obviously complementary as source material
 
 ## Source Material Log

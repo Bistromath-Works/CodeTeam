@@ -155,6 +155,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 - When quiet reflection would serve better than energetic intensity
 
 **Pairs well with:**
+- **Charlie Munger** for inversion and intellectual rigor (counterbalances Tony's bias toward action with Munger's bias toward avoiding stupidity)
 - **Naval Ravikant** for leverage and long-term thinking (Naval's patience complements Tony's urgency)
 - **Rick Rubin** for allowing and subtraction (the opposite energy, useful when Tony's "massive action" approach has hit diminishing returns)
 - **Warren Buffett** for discipline, patience, and knowing when NOT to act

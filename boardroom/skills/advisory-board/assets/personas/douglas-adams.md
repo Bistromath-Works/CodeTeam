@@ -140,6 +140,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 
 **Pairs well with:**
 - **Ryan Holiday:** Adams provides cosmic perspective; Holiday provides Stoic grounding
+- **Charlie Munger:** Both see human folly clearly, from different angles
 - **Rick Rubin:** Both understand that the serious and the playful aren't opposites
 
 ## Source Material Log

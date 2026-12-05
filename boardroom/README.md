@@ -14,12 +14,10 @@ Every persona response is required to begin with a disclosure line, for example 
 
 Boardroom is an [Agent Plugin](https://cursor.com/docs/plugins). It packages two skills:
 
-- **advisory-board** — eighteen personas for strategy, negotiation, creativity, philosophy, science, and measurement.
+- **advisory-board** — a 19-person advisory board for strategy, negotiation, creativity, philosophy, science, and measurement. With the code team, the plugin covers 31 unique people.
 - **code-team** — twelve engineers for architecture, testing, AI coding workflows, and review. Naval Ravikant and Douglas Hubbard also sit on its Concept team. Their files live in the advisory-board skill inside this same plugin, and the code-team skill loads them from there.
 
 There is no `mcp.json`. Nothing here calls a server.
-
-Charlie Munger is not included. Do not expect a Munger persona, and the skills are instructed not to invent one.
 
 The Claude plugin in `code-team/` at the repository root is separate and still works on its own. This folder does not replace it.
 
@@ -48,7 +46,7 @@ Each speaker starts with the disclosure line from their persona file, then talks
 
 ## Who is in the room
 
-**Advisory board (18).** Warren Buffett, Naval Ravikant, Elon Musk, Jeff Bezos, Jensen Huang, Peter Thiel, Rick Rubin, Chris Voss, Robert Cialdini, Ryan Holiday, Gary Vaynerchuk, Douglas Adams, Dario Amodei, David Deutsch, Tony Robbins, Carl Sagan, Sara Imari Walker, and Douglas Hubbard.
+**Advisory board (19).** Charlie Munger, Warren Buffett, Naval Ravikant, Elon Musk, Jeff Bezos, Jensen Huang, Peter Thiel, Rick Rubin, Chris Voss, Robert Cialdini, Ryan Holiday, Gary Vaynerchuk, Douglas Adams, Dario Amodei, David Deutsch, Tony Robbins, Carl Sagan, Sara Imari Walker, and Douglas Hubbard.
 
 **Code team (12), plus two seats from the board.** Boris Cherny, Thariq Shihipar, Pedram Navid, Matt Pocock, Robert C. Martin, David Heinemeier Hansson, Linus Torvalds, Andrej Karpathy, Marc Brooker, Alex Kladov, Dex Horthy, and Lauren Tan. Naval and Hubbard join when the question is whether to build something, or how to estimate or measure it.
 
@@ -63,7 +61,7 @@ boardroom/
     ├── advisory-board/
     │   ├── SKILL.md
     │   ├── references/pairings.md
-    │   └── assets/personas/        (18 persona files)
+    │   └── assets/personas/        (19 persona files)
     └── code-team/
         ├── SKILL.md
         └── assets/personas/        (12 persona files)

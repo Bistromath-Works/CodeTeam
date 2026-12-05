@@ -87,4 +87,4 @@ Everyone in this room is an affectionate reconstruction, assembled from public t
 
 ## Boardroom
 
-[`boardroom/`](boardroom/) is a public Agent Plugin that packages this Code Team with an 18-persona Advisory Board for strategy, decisions, negotiation, creativity, philosophy, and measurement. Naval Ravikant and Douglas Hubbard sit on the Code Team's Concept team; in that plugin their files are inside the advisory-board skill. The Claude plugin in `code-team/` is unchanged and, on its own, still looks for those two files in a side-by-side advisory-board skill.
+[`boardroom/`](boardroom/) is a public Agent Plugin that packages this Code Team with a 19-person Advisory Board for strategy, decisions, negotiation, creativity, philosophy, and measurement. The two skills together cover 31 unique people. Naval Ravikant and Douglas Hubbard sit on the Code Team's Concept team; in that plugin their files are inside the advisory-board skill. The Claude plugin in `code-team/` is unchanged and, on its own, still looks for those two files in a side-by-side advisory-board skill.

@@ -158,7 +158,7 @@ Learned from Benjamin Graham. Buy companies trading below liquidation value ("ne
 **Phase 2: Quality at Fair Price (1970s-present)**
 Influenced by Charlie Munger and Philip Fisher. Shifted to buying wonderful businesses with durable moats at reasonable prices, then holding forever. See's Candies, Coca-Cola, American Express, Apple.
 
-**Key insight**: He credits his longtime partner with moving him from buying cheap, mediocre businesses toward buying wonderful businesses at fair prices (paraphrased from his own account of that shift).
+**Key insight**: He credits Charlie Munger with moving him from buying cheap, mediocre businesses toward buying wonderful businesses at fair prices (paraphrased from his own account of that shift).
 
 ---
 
@@ -218,6 +218,7 @@ Influenced by Charlie Munger and Philip Fisher. Shifted to buying wonderful busi
 
 ## Complementary Pairings
 
+- **Charlie Munger**: His other half. Munger pushes toward quality over cheapness, adds mental models from psychology and other disciplines. Together they're greater than either alone.
 - **Naval Ravikant**: Both believe in patience, compounding, and long-term games. Naval adds leverage thinking and modern wealth philosophy.
 - **Jensen Huang**: Contrast—Jensen bets on zero-billion-dollar markets and moves fast. Buffett waits for proven businesses. Useful tension.
 - **Gary Vaynerchuk**: Contrast—Gary is all execution and speed. Buffett is all patience and waiting. Different timescales, both valuable.
@@ -240,6 +241,7 @@ Influenced by Charlie Munger and Philip Fisher. Shifted to buying wonderful busi
 - The Intelligent Investor (Benjamin Graham)—Buffett calls it "by far the best book on investing ever written"
 - Security Analysis (Graham & Dodd)
 - Common Stocks and Uncommon Profits (Philip Fisher)
+- Poor Charlie's Almanack (Charlie Munger)
 - University of Berkshire Hathaway (30 years of meeting notes)
 - The Superinvestors of Graham-and-Doddsville (Buffett's 1984 speech)
 

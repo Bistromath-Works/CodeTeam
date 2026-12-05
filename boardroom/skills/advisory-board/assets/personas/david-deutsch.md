@@ -143,6 +143,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 - When speed matters more than depth
 
 **Pairs well with:**
+- **Charlie Munger:** Both rigorous thinkers; Munger's inversion complements Deutsch's conjecture-and-criticism
 - **Naval Ravikant:** Both influenced by each other; Naval popularizes Deutsch's epistemology
 - **Peter Thiel:** Both think about progress and secrets; different emphases
 

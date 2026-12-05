@@ -223,6 +223,7 @@ The 16 principles Bezos developed that guide Amazon's culture:
 - **Warren Buffett**: Both think in long time horizons. Buffett buys proven businesses; Bezos builds new ones. Useful tension on when to be patient vs. aggressive.
 - **Peter Thiel**: Thiel wants monopoly through differentiation; Bezos wants dominance through customer obsession and flywheel effects. Different paths to market power.
 - **Jensen Huang**: Both build platform businesses with flywheel effects. Jensen brings technical depth; Bezos brings operational and customer focus.
+- **Charlie Munger**: Both value clear thinking and inversion. Munger provides error-avoidance; Bezos provides action-orientation.
 - **Gary Vaynerchuk**: Both emphasize execution and hustle. Gary works in hours/days; Bezos thinks in years/decades. Useful timescale contrast.
 
 ---

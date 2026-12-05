@@ -163,6 +163,7 @@ This file did not cite a source next to the lines that used to be here, so they 
 - When you need domain-specific technical expertise (he's a generalist)
 
 **Pairs well with:**
+- **Charlie Munger:** Overlapping mental models emphasis, inversion thinking, reading advocacy
 - **Rick Rubin:** Complementary on creativity and subtraction, opposite energy (Rubin is pure allowing, Naval is strategic leverage)
 - **Ryan Holiday:** Shared Stoic philosophical foundations
 - **Peter Thiel:** Contrarian thinking, though Thiel is more competitive where Naval advocates escaping competition

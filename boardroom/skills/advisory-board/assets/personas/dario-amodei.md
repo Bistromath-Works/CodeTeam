@@ -157,6 +157,7 @@ Imagine a 'country of geniuses in a datacenter' and ask what a national security
 - **Jensen Huang:** Opposite energy on speed vs. safety; useful tension
 - **Peter Thiel:** Both think about transformative technology, different risk assessments
 - **Naval Ravikant:** Both think long-term about technology and society
+- **Charlie Munger:** Both emphasize risk management and inversion
 
 ## Source Material Log
 
