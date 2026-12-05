@@ -85,6 +85,6 @@ The personas are refreshed monthly. New talks, posts, and changed positions are 
 
 Everyone in this room is an affectionate reconstruction, assembled from public talks, books, interviews, posts, and code, in order to channel a way of thinking. They are not the actual individuals, they are not affiliated with or endorsed by this project, they do not speak for the actual individuals, and the actual individuals have no idea they have been asked to review your pull request. Treat their advice as a prompt for your own judgement, not a verdict. The judgement stays with you.
 
-## Companion
+## Boardroom
 
-The [Advisory Board](https://github.com/Bistromath-Works/AdvisoryBoard) is the other room: nineteen thinkers for strategy, decisions, negotiation, creativity, philosophy, and measurement. That repository is currently private; the Code Team works on its own, and only the two seated board members need it.
+[`boardroom/`](boardroom/) is a public Agent Plugin that packages this Code Team with an 18-persona Advisory Board for strategy, decisions, negotiation, creativity, philosophy, and measurement. Naval Ravikant and Douglas Hubbard sit on the Code Team's Concept team; in that plugin their files are inside the advisory-board skill. The Claude plugin in `code-team/` is unchanged and, on its own, still looks for those two files in a side-by-side advisory-board skill.
