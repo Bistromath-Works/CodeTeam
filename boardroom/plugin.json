@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boardroom",
+  "description": "AI reconstructions, not the real people. Boardroom bundles a 19-person advisory board and a 12-engineer code team, 31 unique people. Naval Ravikant and Douglas Hubbard sit on both. Every persona is an AI reconstruction based on public material. They are not those people, and those people have not endorsed, sponsored, or reviewed this plugin. Use it for strategy, negotiation, measurement, architecture, testing, and code review.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Bistromath Works"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/Bistromath-Works/CodeTeam",
+  "keywords": [
+    "advisory-board",
+    "code-team",
+    "personas",
+    "decision-making",
+    "software-engineering"
+  ]
+}
