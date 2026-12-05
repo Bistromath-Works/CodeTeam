@@ -1,0 +1,15 @@
+name: boardroom
+
+on:
+  pull_request:
+    paths:
+      - "boardroom/**"
+      - ".github/workflows/boardroom.yml"
+
+jobs:
+  check-personas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check persona guardrails
+        run: python3 boardroom/scripts/check-personas
